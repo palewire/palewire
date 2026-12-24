@@ -266,6 +266,7 @@ repo | description
 [bluesky-search](https://github.com/palewire/bluesky-search)|Search Bluesky posts, find who shared an article, and sweep a site for links to it. An OpenClaw plugin with a bundled skill.
 [chartbeat-stats](https://github.com/palewire/chartbeat-stats)|Read live audience stats from Chartbeat: top pages, referrers, geography and totals. Unofficial and read-only.
 [hacker-news-search](https://github.com/palewire/hacker-news-search)|Search Hacker News stories and comments by words, link, site, author or date. Read-only, no key.
+[notmuch-search](https://github.com/palewire/notmuch-search)|Search a notmuch email archive, on this machine or over SSH. Read-only. Unofficial.
 
 ### Examples
 
