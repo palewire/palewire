@@ -267,6 +267,7 @@ repo | description
 [chartbeat-stats](https://github.com/palewire/chartbeat-stats)|Read live audience stats from Chartbeat: top pages, referrers, geography and totals. Unofficial and read-only.
 [hacker-news-search](https://github.com/palewire/hacker-news-search)|Search Hacker News stories and comments by words, link, site, author or date. Read-only, no key.
 [notmuch-search](https://github.com/palewire/notmuch-search)|Search a notmuch email archive, on this machine or over SSH. Read-only. Unofficial.
+[notmuch-scribe](https://github.com/palewire/notmuch-scribe)|Bring a notmuch email archive into OpenClaw Knowledge. Read-only. An OpenClaw plugin with a bundled skill.
 
 ### Examples
 
