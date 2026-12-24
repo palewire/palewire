@@ -222,6 +222,7 @@ repo | description
 [noaa-wildfires](https://github.com/datadesk/noaa-wildfires)|Download wildfires data from NOAA satellites
 [nws-aurora](https://github.com/palewire/nws-aurora)|Download forecast data for Aurora Borealis and Aurora Australis from the National Weather Service
 [nws-wwa](https://github.com/datadesk/nws-wwa)|Download watch, warning and advisory data from the National Weather Service
+[population-exposure](https://github.com/palewire/population-exposure)|Estimate how many people are in any given area
 [python-googlegeocoder](https://github.com/palewire/python-googlegeocoder)|A simple Python wrapper for version three of Google's geocoder API
 [python-muckrock](https://github.com/palewire/python-muckrock)|A simple Python wrapper for the MuckRock API
 [reuters-style](https://github.com/palewire/reuters-style)|A Python library format dates, numbers and text to conform with the Reuters Style Guide, the standards that guide the world's largest independent newsroom 
