@@ -20,6 +20,7 @@ This README includes a directory of my open-source computer code on GitHub and o
   - [Examples](#examples)
 + [JavaScript](#javascript)
   - [Templates](#templates-1)
+  - [Packages](#packages-1)
   - [Examples](#examples-1)
 + [Other stuff](#other-stuff)
 + [Inactive projects](#inactive-projects)
@@ -256,6 +257,15 @@ repo | description
 :----------- | :------------
 [cuny-jour-static-site-template](https://github.com/palewire/cuny-jour-static-site-template)|A simple SvelteKit starter template for "JOUR 73361: Coding the News," a course taught at the City University of New York's Craig Newmark Graduate School of Journalism
 [fullpage-app-template](https://github.com/palewire/fullpage-app-template)|A template for building and deploying fullpage custom news apps for THE CITY
+[openclaw-plugin-template](https://github.com/palewire/openclaw-plugin-template)|A GitHub template for OpenClaw plugins that bundle a skill, published to ClawHub from GitHub Actions.
+
+### Packages
+
+repo | description
+:----------- | :------------
+[bluesky-search](https://github.com/palewire/bluesky-search)|Search Bluesky posts, find who shared an article, and sweep a site for links to it. An OpenClaw plugin with a bundled skill.
+[chartbeat-stats](https://github.com/palewire/chartbeat-stats)|Read live audience stats from Chartbeat: top pages, referrers, geography and totals. Unofficial and read-only.
+[hacker-news-search](https://github.com/palewire/hacker-news-search)|Search Hacker News stories and comments by words, link, site, author or date. Read-only, no key.
 
 ### Examples
 
