@@ -269,6 +269,7 @@ repo | description
 [hacker-news-search](https://github.com/palewire/hacker-news-search)|Search Hacker News stories and comments by words, link, site, author or date. Read-only, no key.
 [notmuch-search](https://github.com/palewire/notmuch-search)|Search a notmuch email archive, on this machine or over SSH. Read-only. Unofficial.
 [notmuch-scribe](https://github.com/palewire/notmuch-scribe)|Bring a notmuch email archive into OpenClaw Knowledge. Read-only. An OpenClaw plugin with a bundled skill.
+[obsidian-scribe](https://github.com/palewire/obsidian-scribe)|Learn from an Obsidian vault into OpenClaw Knowledge. Read-only. Unofficial.
 
 ### Examples
 
