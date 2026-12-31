@@ -267,6 +267,7 @@ repo | description
 [101domain-mcp](https://github.com/palewire/101domain-mcp)|Reach 101domain's hosted MCP server from OpenClaw to look up and manage domains. Unofficial.
 [bluesky-search](https://github.com/palewire/bluesky-search)|Search Bluesky posts, find who shared an article, and sweep a site for links to it. An OpenClaw plugin with a bundled skill.
 [chartbeat-stats](https://github.com/palewire/chartbeat-stats)|Read live audience stats from Chartbeat: top pages, referrers, geography and totals. Unofficial and read-only.
+[datawrapper-openclaw](https://github.com/palewire/datawrapper-openclaw)|Make and edit Datawrapper charts from OpenClaw, through Datawrapper's own MCP server. Unofficial.
 [hacker-news-search](https://github.com/palewire/hacker-news-search)|Search Hacker News stories and comments by words, link, site, author or date. Read-only, no key.
 [notmuch-search](https://github.com/palewire/notmuch-search)|Search a notmuch email archive, on this machine or over SSH. Read-only. Unofficial.
 [notmuch-scribe](https://github.com/palewire/notmuch-scribe)|Bring a notmuch email archive into OpenClaw Knowledge. Read-only. An OpenClaw plugin with a bundled skill.
